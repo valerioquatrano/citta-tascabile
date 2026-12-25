@@ -1,0 +1,36 @@
+{
+ "personaggi": {
+  "Narratrice": {
+   "tipo": "umano",
+   "effetto": "nessuno (voce normale)",
+   "tono_hz": [
+    150,
+    270
+   ]
+  },
+  "Giornalista": {
+   "tipo": "umano",
+   "effetto": "nessuno (voce normale)",
+   "tono_hz": [
+    150,
+    310
+   ]
+  },
+  "Omino": {
+   "tipo": "umano",
+   "effetto": "nessuno (grida)",
+   "tono_hz": [
+    180,
+    530
+   ]
+  },
+  "Sindaco": {
+   "tipo": "umano",
+   "effetto": "nessuno (voce normale)",
+   "tono_hz": [
+    95,
+    150
+   ]
+  }
+ }
+}

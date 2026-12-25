@@ -1,0 +1,258 @@
+{
+ "intro": [
+  "n",
+  "Questa è la tua città. Il sindaco sei tu."
+ ],
+ "tut1": [
+  "n",
+  "Guarda: scelgo il parco e lo metto qui."
+ ],
+ "tut2": [
+  "n",
+  "Il diavoletto rosso apre i dispetti."
+ ],
+ "tut3": [
+  "n",
+  "Tocca a te. Premi il diavoletto rosso."
+ ],
+ "tut4": [
+  "n",
+  "Ora scegli un dispetto e clicca sulla città."
+ ],
+ "gira": [
+  "n",
+  "Trascina il prato per girare la città."
+ ],
+ "libero": [
+  "n",
+  "Adesso fai quello che vuoi."
+ ],
+ "i_afferra": [
+  "n",
+  "Prendi un omino, trascinalo e lancialo."
+ ],
+ "i_palla": [
+  "n",
+  "Clicca e la palla gigante parte."
+ ],
+ "i_meteora": [
+  "n",
+  "Clicca dove far cadere il meteorite."
+ ],
+ "i_tornado": [
+  "n",
+  "Guida la tromba d’aria con il mouse."
+ ],
+ "i_piede": [
+  "n",
+  "Clicca e il piedone schiaccia tutto."
+ ],
+ "i_fulmine": [
+  "n",
+  "Clicca dove far cadere il fulmine."
+ ],
+ "i_vola": [
+  "n",
+  "Clicca e tutti volano in aria."
+ ],
+ "i_camion": [
+  "n",
+  "Clicca dove scaricare la spazzatura."
+ ],
+ "i_casa": [
+  "n",
+  "Clicca sul prato per fare una casa."
+ ],
+ "i_parco": [
+  "n",
+  "Clicca sul prato per fare un parco."
+ ],
+ "i_bus": [
+  "n",
+  "Clicca sul prato per fare la fermata."
+ ],
+ "i_pala": [
+  "n",
+  "Clicca sul prato per fare una pala."
+ ],
+ "i_carbone": [
+  "n",
+  "Clicca sul prato per fare la centrale."
+ ],
+ "i_disc": [
+  "n",
+  "Clicca sul prato per fare la discarica."
+ ],
+ "i_ruspa": [
+  "n",
+  "Clicca sulla cosa da togliere."
+ ],
+ "tg1": [
+  "t",
+  "Fulmine in centro! Il colpevole sei tu!"
+ ],
+ "tg2": [
+  "t",
+  "Tromba d’aria: cappelli volati via!"
+ ],
+ "tg3": [
+  "t",
+  "Meteorite gigante! Che botto pazzesco!"
+ ],
+ "tg4": [
+  "t",
+  "Palla gigante: tutti giù come birilli!"
+ ],
+ "tg5": [
+  "t",
+  "Un piedone schiaccia la città!"
+ ],
+ "tg6": [
+  "t",
+  "Gli abitanti volano! Chi è stato?"
+ ],
+ "tg7": [
+  "t",
+  "Spazzatura ovunque! Che puzza tremenda!"
+ ],
+ "tg8": [
+  "t",
+  "Cittadino lanciato in orbita!"
+ ],
+ "o1": [
+  "o",
+  "Aiuto! Il mio cappello vola via!"
+ ],
+ "o2": [
+  "o",
+  "Scappate! Scappate!"
+ ],
+ "o3": [
+  "o",
+  "Basta dispetti!"
+ ],
+ "o4": [
+  "o",
+  "Sono piatto come una pizza!"
+ ],
+ "o5": [
+  "o",
+  "Voglio la mamma!"
+ ],
+ "o6": [
+  "o",
+  "Che puzza! Mi tappo il naso!"
+ ],
+ "o7": [
+  "o",
+  "Non si respira più, aiuto!"
+ ],
+ "o8": [
+  "o",
+  "Ahia, il mio sedere!"
+ ],
+ "s1": [
+  "s",
+  "Basta! Io scappo in elicottero!"
+ ],
+ "s2": [
+  "s",
+  "Chi ha rotto la mia città?"
+ ],
+ "s3": [
+  "s",
+  "Calma, cittadini! Va tutto benissimo!"
+ ],
+ "m1": [
+  "n",
+  "È buio. Metti tre pale sul prato."
+ ],
+ "m2": [
+  "n",
+  "Metti la centrale: niente fumo sulle case."
+ ],
+ "m3": [
+  "n",
+  "Metti la discarica lontano dalle case."
+ ],
+ "m4": [
+  "n",
+  "Metti due fermate vicino alle case."
+ ],
+ "m5": [
+  "n",
+  "Metti tre parchi vicino alle case."
+ ],
+ "m6": [
+  "n",
+  "Con la ruspa togli la centrale che fuma."
+ ],
+ "m7": [
+  "n",
+  "Metti tre case lontano da fumo e puzza."
+ ],
+ "m8": [
+  "n",
+  "Fai diventare verdi tutte e quattro le faccine."
+ ],
+ "sbagliato": [
+  "n",
+  "Hai sbagliato."
+ ],
+ "bravo": [
+  "n",
+  "Bravo! Hai fatto bene."
+ ],
+ "e_vento": [
+  "n",
+  "Il vento porta il fumo sulle case."
+ ],
+ "e_disc": [
+  "n",
+  "La discarica è troppo vicina alle case."
+ ],
+ "e_bus": [
+  "n",
+  "Le fermate vanno vicino alle case."
+ ],
+ "e_parco": [
+  "n",
+  "Il parco va vicino alle case."
+ ],
+ "fine": [
+  "n",
+  "Hai finito tutte le missioni. Che sindaco!"
+ ],
+ "f_aria": [
+  "n",
+  "Questa è l’aria."
+ ],
+ "f_luce": [
+  "n",
+  "Questa è la luce."
+ ],
+ "f_pulito": [
+  "n",
+  "Questo è il pulito."
+ ],
+ "f_festa": [
+  "n",
+  "Questa è l’allegria."
+ ],
+ "e_casa": [
+  "n",
+  "La casa è troppo vicina a fumo o puzza."
+ ],
+ "e_ruspa": [
+  "n",
+  "Devi togliere solo la centrale."
+ ],
+ "g1": [
+  "g",
+  "Largo! Il mio monopattino non frena!"
+ ],
+ "v1": [
+  "v",
+  "Scusate, avete visto il mio rubinetto?"
+ ]
+}
